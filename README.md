@@ -153,7 +153,10 @@ I developed this project over eight weeks, completing each stage step by step.
 
 ## Live Dashboard
 
-The live application link will be updated after successful deployment on Streamlit Community Cloud.
+Explore my interactive StreamScope dashboard online.
+
+[Click here to launch StreamScope](https://streamscope-netflix-analyzer.streamlit.app/)
+
 
 ## What I Learned
 
